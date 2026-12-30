@@ -43,7 +43,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-wi
 footer .links a{padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);color:#e8e8ed}
 footer .links a:hover{background:rgba(27,217,106,.16);border-color:rgba(27,217,106,.45);color:#fff}
 @media(max-width:640px){.nav{font-size:13.5px;max-width:96vw;overflow-x:auto}.nav b{display:none}.card{padding:28px 22px}.hero{padding-top:120px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html,body{overflow-x:hidden}.card{scroll-margin-top:96px}code{white-space:nowrap}.hero>*{animation-duration:.6s}.hero p{animation-delay:.05s}.hero .cta{animation-delay:.1s}.hero .term{animation-delay:.18s}@media(max-width:640px){.hero{padding:120px 18px 64px}.hero h1{font-size:clamp(36px,11vw,54px)}.hero p{font-size:18px}.nav{gap:2px;padding:6px}.nav a{padding:8px 11px}.btn,.btn2{display:block;max-width:340px;margin:8px auto;padding:15px 20px;font-size:16px}.term{padding:20px}table{font-size:15px}td,th{padding:10px 6px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 `;
 export default function Page() {
   return (<main>
