@@ -37,13 +37,13 @@ h2{font-size:clamp(34px,5vw,54px);letter-spacing:-.02em;margin:0 0 18px}h3{font-
 p,li{font-size:18px;line-height:1.68;color:#c9ced8}
 code{background:rgba(27,217,106,.10);border:1px solid rgba(27,217,106,.25);border-radius:9px;padding:3px 9px;color:#7dffb0;font-size:16px}
 pre{background:#07090b;border:1px solid rgba(255,255,255,.10);border-radius:20px;padding:24px;overflow:auto;color:#d7ffe4;font-size:16px;line-height:1.65}
-table{width:100%;border-collapse:collapse;font-size:17px}td,th{border-bottom:1px solid rgba(255,255,255,.09);padding:15px;text-align:left;color:#c9ced8}
+table{width:100%;border-collapse:collapse;font-size:16px;table-layout:fixed;word-break:break-word}td,th{border-bottom:1px solid rgba(255,255,255,.09);padding:15px;text-align:left;color:#c9ced8}
 footer{background:#060708;padding:70px 24px;text-align:center;color:#8b919d;border-top:1px solid rgba(255,255,255,.07)}
 footer .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:920px;margin:26px auto}
 footer .links a{padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);color:#e8e8ed}
 footer .links a:hover{background:rgba(27,217,106,.16);border-color:rgba(27,217,106,.45);color:#fff}
-@media(max-width:640px){.nav{font-size:13.5px;max-width:96vw;overflow-x:auto}.nav b{display:none}.card{padding:28px 22px}.hero{padding-top:120px}}
-html,body{overflow-x:hidden}.card{scroll-margin-top:96px}code{white-space:nowrap}.hero>*{animation-duration:.6s}.hero p{animation-delay:.05s}.hero .cta{animation-delay:.1s}.hero .term{animation-delay:.18s}@media(max-width:640px){.hero{padding:120px 18px 64px}.hero h1{font-size:clamp(36px,11vw,54px)}.hero p{font-size:18px}.nav{gap:2px;padding:6px}.nav a{padding:8px 11px}.btn,.btn2{display:block;max-width:340px;margin:8px auto;padding:15px 20px;font-size:16px}.term{padding:20px}table{font-size:15px}td,th{padding:10px 6px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:640px){.nav{font-size:13.5px;max-width:96vw;overflow-x:auto}.nav b{display:none}.card{padding:26px 20px;border-radius:24px}.wrap{padding:10px 14px 70px}.hero{padding-top:120px}code{white-space:normal;word-break:break-all}td,th{padding:11px 8px;font-size:15px}pre{font-size:14px;padding:18px}p,li{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 `;
 export default function Page() {
   return (<main>
