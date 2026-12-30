@@ -44,6 +44,29 @@ footer .links a{padding:9px 18px;border-radius:999px;background:rgba(255,255,255
 footer .links a:hover{background:rgba(27,217,106,.16);border-color:rgba(27,217,106,.45);color:#fff}
 @media(max-width:640px){.nav{font-size:13.5px;max-width:96vw;overflow-x:auto}.nav b{display:none}.card{padding:26px 20px;border-radius:24px}.wrap{padding:10px 14px 70px}.hero{padding-top:120px}code{white-space:normal;word-break:break-all}td,th{padding:11px 8px;font-size:15px}pre{font-size:14px;padding:18px}p,li{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* every-device pass */
+html,body{overflow-x:hidden;max-width:100%}
+img,pre,table{max-width:100%}
+.wrap{width:min(1000px,100%)}
+.card{overflow-wrap:anywhere}
+pre{white-space:pre-wrap;word-break:break-word}
+@media(max-width:900px){.hero h1{font-size:clamp(44px,10vw,76px)}.card{padding:34px 28px}}
+@media(max-width:640px){
+ .nav{left:8px;right:8px;transform:none;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}
+ .nav::-webkit-scrollbar{display:none}
+ .hero{min-height:auto;padding:118px 16px 56px}
+ .hero h1{font-size:clamp(38px,11.5vw,54px)}
+ .hero p{font-size:18px}
+ .btn,.btn2{display:block;width:min(340px,100%);margin:8px auto;text-align:center}
+ .term{font-size:14px;padding:18px;border-radius:18px}
+ table,tbody,tr,td,th{display:block;width:100%}
+ thead{display:none}tr{border-bottom:1px solid rgba(255,255,255,.09);padding:10px 0}
+ td,th{border:none;padding:5px 0}
+ footer .links a{font-size:14px;padding:8px 14px}
+}
+@media(max-width:380px){.hero h1{font-size:36px}h2{font-size:30px}.card{padding:22px 16px}.nav a{padding:8px 11px}}
+@media(min-width:1600px){.wrap{max-width:1120px}.hero h1{font-size:124px}}
 `;
 export default function Page() {
   return (<main>
